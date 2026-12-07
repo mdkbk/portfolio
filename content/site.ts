@@ -14,7 +14,7 @@ export const site = {
   intro:
     "I build AI agents and the full-stack apps around them. The part I like most is the middle bit — sitting with the people who have the problem, then figuring out what the model actually needs to do for them.",
 
-  now: "Doing my master's in AI and looking for opportunities in AI consulting, forward deployed engineering or applied AI projects.",
+  now: "Doing my master's in AI and looking for internships and roles where I can build real things with AI and software, from agents and ML to full-stack products.",
 
   story:
     "I did my bachelor's in computer systems engineering at Sunderland, where my research on deep learning for brain tumour detection got picked as one of the top papers in my cohort. Then I joined a startup in Nepal as a full-stack developer, building for real clients with real deadlines, which taught me more than any course. Now I'm doing my master's in AI here in the United States.",
