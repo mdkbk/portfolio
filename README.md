@@ -1,4 +1,4 @@
-# Maldika BK — portfolio
+# Portfolio
 
 My personal site. The hero draws my name as a few thousand points that scatter when you run the cursor (or a finger) through them, then settle back.
 
