@@ -3,6 +3,7 @@ import { site } from "@/content/site";
 import ContactForm from "@/components/ContactForm";
 import ParticleName from "./ParticleName";
 import ProjectIndex from "./ProjectIndex";
+import Logo from "./Logo";
 import s from "./Signal.module.css";
 
 const resume = site.links.find((l) => l.label === "Resume");
@@ -10,9 +11,9 @@ const resume = site.links.find((l) => l.label === "Resume");
 /** Your name as a live point cloud, on cream paper. */
 export default function Signal() {
   return (
-    <div className={s.page}>
+    <div className={s.page} id="top">
       <header className={s.top}>
-        <span className={s.mark}>{site.handle}</span>
+        <Logo name={site.name} />
         <nav aria-label="Sections">
           <a href="#work">Work</a>
           <a href="#about">About</a>

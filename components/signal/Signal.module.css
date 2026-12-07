@@ -21,7 +21,10 @@
   display: flex; justify-content: space-between; align-items: center;
   padding: 1.25rem clamp(1.25rem, 4vw, 3rem);
 }
-.mark { font-weight: 800; font-size: 1.25rem; color: var(--ink); letter-spacing: -0.03em; }
+.logo { display: inline-flex; align-items: center; color: var(--ink); border-radius: 4px; transition: color 0.2s; }
+.logo svg { height: 30px; width: auto; }
+.logo:hover { color: var(--madder); }
+
 .top nav { display: flex; gap: 1.5rem; font-weight: 500; }
 .top nav a { text-decoration: none; }
 .top nav .resume { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; padding: 0.3rem 0.85rem; margin: -0.3rem 0; border: 1.5px solid var(--ink); border-radius: 999px; }
